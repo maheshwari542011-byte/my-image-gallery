@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="gallery-container">
+
+        <!-- Website Heading -->
+        <h1>My Image Gallery</h1>
+
+        <p class="subtitle">
+            Explore the beauty of nature
+        </p>
+
+        <!-- Image Display Section -->
+        <div class="image-container">
+
+            <img
+                id="galleryImage"
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000"
+                alt="Beautiful landscape"
+            >
+
+        </div>
+
+        <!-- Image Caption -->
+        <p id="caption">Beautiful Landscape</p>
+
+        <!-- Image Number -->
+        <p id="imageNumber">Image 1 of 4</p>
+
+        <!-- Navigation Buttons -->
+        <div class="button-container">
+
+            <button id="prevBtn">
+                ❮ Previous
+            </button>
+
+            <button id="nextBtn">
+                Next ❯
+            </button>
+
+        </div>
+
+        <!-- Slideshow Button -->
+        <button id="playBtn" class="play-button">
+            ▶ Play Slideshow
+        </button>
+
+        <!-- Navigation Dots -->
+        <div id="dotsContainer" class="dots-container"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
